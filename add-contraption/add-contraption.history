@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UndoHistory>
+  <UndoTransaction tv-sec="1764484703" tv-usec="303499" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="73" new="72" id="1118066"/>
+        <Change property="Velocity" old="73" new="72" id="1118249"/>
+        <Change property="Velocity" old="73" new="72" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="315439" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="72" new="71" id="1118066"/>
+        <Change property="Velocity" old="72" new="71" id="1118249"/>
+        <Change property="Velocity" old="72" new="71" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="325768" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="71" new="70" id="1118066"/>
+        <Change property="Velocity" old="71" new="70" id="1118249"/>
+        <Change property="Velocity" old="71" new="70" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="347270" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="70" new="69" id="1118066"/>
+        <Change property="Velocity" old="70" new="69" id="1118249"/>
+        <Change property="Velocity" old="70" new="69" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="358669" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="69" new="68" id="1118066"/>
+        <Change property="Velocity" old="69" new="68" id="1118249"/>
+        <Change property="Velocity" old="69" new="68" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="392593" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="68" new="67" id="1118066"/>
+        <Change property="Velocity" old="68" new="67" id="1118249"/>
+        <Change property="Velocity" old="68" new="67" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="788236" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="67" new="66" id="1118066"/>
+        <Change property="Velocity" old="67" new="66" id="1118249"/>
+        <Change property="Velocity" old="67" new="66" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="809846" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="66" new="65" id="1118066"/>
+        <Change property="Velocity" old="66" new="65" id="1118249"/>
+        <Change property="Velocity" old="66" new="65" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="831872" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="65" new="64" id="1118066"/>
+        <Change property="Velocity" old="65" new="64" id="1118249"/>
+        <Change property="Velocity" old="65" new="64" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="844327" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="64" new="63" id="1118066"/>
+        <Change property="Velocity" old="64" new="63" id="1118249"/>
+        <Change property="Velocity" old="64" new="63" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="857270" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="63" new="62" id="1118066"/>
+        <Change property="Velocity" old="63" new="62" id="1118249"/>
+        <Change property="Velocity" old="63" new="62" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="875581" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="62" new="61" id="1118066"/>
+        <Change property="Velocity" old="62" new="61" id="1118249"/>
+        <Change property="Velocity" old="62" new="61" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="888812" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="61" new="60" id="1118066"/>
+        <Change property="Velocity" old="61" new="60" id="1118249"/>
+        <Change property="Velocity" old="61" new="60" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484703" tv-usec="920805" name="change velocities">
+    <NoteDiffCommand midi-source="37453">
+      <ChangedNotes>
+        <Change property="Velocity" old="60" new="59" id="1118066"/>
+        <Change property="Velocity" old="60" new="59" id="1118249"/>
+        <Change property="Velocity" old="60" new="59" id="1120453"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseContent" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+          <MIDINotes region-id="37461">
+            <note note-id="1120453"/>
+            <note note-id="1118249"/>
+            <note note-id="1118066"/>
+          </MIDINotes>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764484729" tv-usec="878418" name="duplicate region">
+    <StatefulDiffCommand obj-id="37351" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="39465"/>
+          <Add id="39472"/>
+          <Add id="39479"/>
+          <Add id="39486"/>
+          <Add id="39493"/>
+          <Add id="39500"/>
+          <Add id="39507"/>
+          <Add id="39514"/>
+          <Add id="39521"/>
+          <Add id="39528"/>
+          <Add id="39535"/>
+          <Add id="39542"/>
+          <Add id="39549"/>
+          <Add id="39556"/>
+          <Add id="39563"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="37461"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="194" left-frame="2713339" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="39500"/>
+            <Region id="39556"/>
+            <Region id="39563"/>
+            <Region id="39486"/>
+            <Region id="39479"/>
+            <Region id="39535"/>
+            <Region id="39521"/>
+            <Region id="39465"/>
+            <Region id="39507"/>
+            <Region id="39528"/>
+            <Region id="39514"/>
+            <Region id="39542"/>
+            <Region id="39549"/>
+            <Region id="39493"/>
+            <Region id="39472"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764485797" tv-usec="461517" name="capture">
+    <StatefulDiffCommand obj-id="39738" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="39858"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764485805" tv-usec="336210" name="Region end trim">
+    <StatefulDiffCommand obj-id="39858" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <length from="b84072@b274560" to="b71040@b274560"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1552" left-frame="1711791" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="39858"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1552" left-frame="1711791" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="39858"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764485808" tv-usec="249987" name="Region start trim">
+    <StatefulDiffCommand obj-id="39858" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <start from="b0" to="b9600"/>
+        <length from="b71040@b274560" to="b61440@b284160"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1552" left-frame="1711791" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="39858"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1552" left-frame="1711791" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="39858"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1764486085" tv-usec="762850" name="duplicate region">
+    <StatefulDiffCommand obj-id="39738" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="39977"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1552" left-frame="1711791" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="39858"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1552" left-frame="1711791" y-origin="1488">
+        <Selection>
+          <Regions>
+            <Region id="39977"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+</UndoHistory>
